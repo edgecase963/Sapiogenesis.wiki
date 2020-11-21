@@ -7,4 +7,6 @@ The inspiration of this project came from [Biogenesis](https://libregamewiki.org
 
 Unlike Biogenesis however, Sapiogenesis is designed to include neural networks into each organism. And in this project those neural networks can mutate and adapt as creatures produce offspring just like their physical bodies do. Each network is designed specifically for each individual creature's body. It also includes [Recurrent Neural Network](https://stanford.edu/~shervine/teaching/cs-230/cheatsheet-recurrent-neural-networks) creation, allowing organisms be smarter at the cost of simulation speed.
 
-## [Environmental Lag](https://github.com/edgecase963/Sapiogenesis/wiki/Environment-Lag)
+### Wiki pages
+
+* [Reducing Environment Lag](https://github.com/edgecase963/Sapiogenesis/wiki/Environment-Lag)
